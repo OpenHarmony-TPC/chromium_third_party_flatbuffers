@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "flatbuffers",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "187240970746d00bbd26b0f5873ed54d2477f9f3",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/google/flatbuffers.git@187240970746d00bbd26b0f5873ed54d2477f9f3",
+        "Description": "第三方软件flatbuffers，高效的跨平台序列化库"
+    }
+]
